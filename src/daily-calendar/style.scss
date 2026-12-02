@@ -1,0 +1,415 @@
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wp-block-orthodox-resources-daily-calendar {
+	--ihor-dc-height: 'auto';
+	--ihor-dc-btns-height: 50px;
+
+	font-family: arial, helvetica, sans-serif;
+	position: relative;
+	height: var(--ihor-dc-height);
+	overflow: hidden;
+
+	.ordc {
+
+		&-buttons-bar {
+			position: sticky;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: var(--ihor-dc-btns-height);
+			text-align: left;
+			display: flex;
+			justify-content: start;
+			margin-bottom: 1em;
+			flex-wrap: wrap;
+			padding: 5px;
+			background-color: #fff;
+			z-index: 2;
+
+			.ocb-dp {
+				margin: 4px 2px;
+			}
+		}
+
+		&-button {
+			background-color: #808080;
+			border: none;
+			color: #fff;
+			margin: 4px 2px;
+			min-width: 32px;
+			min-height: 32px;
+			font-size: 12pt;
+			text-decoration: none;
+			position: relative;
+			cursor: pointer;
+
+			&.lang-toggle {
+				text-transform: uppercase;
+				margin: auto 0 auto auto;
+			}
+
+			&--svg {
+
+				svg {
+					height: 24px;
+					width: 24px;
+				}
+			}
+
+			&-close {
+				margin: 0 0 0 auto;
+			}
+		}
+
+		&-popup {
+			display: flex;
+			justify-content: flex-start;
+			align-items: flex-start;
+			flex-direction: column;
+			background: #fff;
+			border: 1px solid #000;
+			box-sizing: border-box;
+			overflow: hidden;
+			position: absolute;
+			height: 100%;
+			width: 100%;
+			top: 0;
+			left: 0;
+			visibility: visible;
+			opacity: 1;
+			z-index: 3;
+
+			&-loading {
+				display: block;
+			}
+
+			&-content {
+				width: 100%;
+				visibility: visible;
+				opacity: 1;
+			}
+
+			.ordc-buttons-bar {
+				border-bottom: 2px solid #e3e3e3;
+			}
+
+			.dataheader {
+				font-size: 1.3em;
+				margin-bottom: 1em;
+			}
+
+			.ofd_los {
+
+				&_header {
+					position: sticky;
+					top: 0;
+					border-bottom: 1px solid #fff;
+					background: #fff;
+					font-weight: 700;
+					font-size: 1.2em;
+				}
+
+				&_body {
+					min-width: 1em;
+				}
+			}
+		}
+	}
+
+	.fetch-container {
+		display: block;
+		width: 100%;
+		overflow-y: auto;
+		padding: 0 10px;
+		height: var(--ihor-dc-height);
+
+		.content {
+			height: calc(100% - var(--ihor-dc-btns-height) - 20px);
+			overflow-y: auto;
+
+			table {
+
+				td {
+					vertical-align: top; // align verse numbers to gop
+				}
+			}
+		}
+	}
+
+	.hidden {
+		display: none;
+	}
+
+	.fade-in {
+		transition: opacity 0.5s linear;
+		visibility: visible;
+		opacity: 1;
+
+		&.hidden {
+			display: block;
+			visibility: hidden;
+			opacity: 0;
+			transition: visibility 0s 0.5s, opacity 0.5s linear;
+			pointer-events: none; // allow clicks to pass through
+		}
+	}
+
+	.normaltext,
+	.minortext {
+		font-weight: 400;
+	}
+
+	.dataheader,
+	.headerheader,
+	.headerfast,
+	.headernofast,
+	.scriptureheader,
+	.troparionheader {
+		font-weight: 700;
+	}
+
+	a {
+		font-size: 0.9em;
+		font-weight: 700;
+		text-decoration: none;
+	}
+
+	p.pdataheader,
+	p.pheaderheader,
+	p.pscriptureheader,
+	p.ptroparionheader {
+		word-spacing: 0;
+		text-indent: 0;
+		line-height: 1;
+		margin-left: 0;
+		margin-right: 0;
+		margin-top: 1.5em;
+		margin-bottom: 0.5em;
+		font-size: 1.1em;
+	}
+
+	p.pheaderheader,
+	p.pscriptureheader,
+	p.ptroparionheader {
+		border-bottom: 1px solid;
+	}
+
+	p.pdataheader {
+		font-size: 1.2em;
+		position: sticky;
+		top: 0;
+		background: #fff;
+		padding-bottom: 1em;
+		margin-bottom: 1em;
+		margin-top: 0;
+		z-index: 1;
+	}
+
+	&.is-style-blue {
+
+		.minortext {
+			color: #757575;
+		}
+
+		.dataheader {
+			color: #369;
+		}
+
+		.headerheader {
+			color: #000;
+		}
+
+		.headerfast {
+			color: #008000;
+		}
+
+		.headernofast {
+			color: #ff5050;
+		}
+
+		.scriptureheader {
+			color: #000;
+		}
+
+		.troparionheader {
+			color: #000;
+		}
+
+		.troparionseparator {
+			background-color: #33c;
+		}
+
+		p.pdataheader {
+			line-height: 1.2;
+			margin-top: 1.5em;
+		}
+
+		p.pheaderheader {
+			line-height: 1.2;
+			margin-top: 1.5em;
+		}
+
+		p.pscriptureheader {
+			line-height: 1.2;
+			margin-top: 1.5em;
+		}
+
+		p.ptroparionheader {
+			line-height: 1.2;
+			margin-top: 1.5em;
+		}
+
+		.ordc-button {
+			color: #656565;
+			background-color: transparent;
+		}
+
+		.ordc-button:hover {
+			background-color: transparent;
+			color: #8c8c8c;
+		}
+
+		.ordc-button:active {
+			position: relative;
+			top: 1pt;
+		}
+	}
+
+	&.is-style-grey {
+
+		a:link {
+			color: rgb(0, 0, 255);
+		}
+
+		a:visited {
+			color: rgb(0, 0, 255);
+		}
+
+		a:hover {
+			color: rgb(153, 153, 153);
+		}
+
+		a:link.main {
+			color: #333;
+		}
+
+		a:visited.main {
+			color: #333;
+		}
+
+		a:hover.main {
+			color: #699;
+		}
+
+		a:active.main {
+			color: #f00;
+		}
+
+		.normaltext {
+			color: #000;
+		}
+
+		.minortext {
+			color: #757575;
+		}
+
+		.dataheader {
+			color: #699;
+		}
+
+		.headerheader {
+			color: #000;
+		}
+
+		.headerfast {
+			color: #008000;
+		}
+
+		.headernofast {
+			color: #ff5050;
+		}
+
+		.scriptureheader {
+			color: #000;
+		}
+
+		.troparionheader {
+			color: #000;
+		}
+
+		.troparionseparator {
+			background-color: #33c;
+		}
+	}
+
+	&.is-style-red {
+
+		a:link {
+			color: rgb(0, 0, 255);
+		}
+
+		a:visited {
+			color: rgb(0, 0, 255);
+		}
+
+		a:hover {
+			color: rgb(153, 153, 153);
+		}
+
+		a:link.main {
+			color: #800000;
+		}
+
+		a:visited.main {
+			color: #800000;
+		}
+
+		a:hover.main {
+			color: #c60;
+		}
+
+		a:active.main {
+			color: #f00;
+		}
+
+		.normaltext {
+			color: #000;
+		}
+
+		.minortext {
+			color: #757575;
+		}
+
+		.dataheader {
+			color: #f30;
+		}
+
+		.headerheader {
+			color: #000;
+		}
+
+		.headerfast {
+			color: #008000;
+		}
+
+		.headernofast {
+			color: #ff5050;
+		}
+
+		.scriptureheader {
+			color: #000;
+		}
+
+		.troparionheader {
+			color: #000;
+		}
+
+		.troparionseparator {
+			background-color: #800000;
+		}
+	}
+}
