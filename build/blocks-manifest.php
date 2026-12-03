@@ -169,5 +169,59 @@ return array(
 				'label' => 'Red'
 			)
 		)
+	),
+	'praying-the-psalms' => array(
+		'$schema' => 'https://schemas.wp.org/trunk/block.json',
+		'apiVersion' => 3,
+		'name' => 'orthodox-resources/praying-the-psalms',
+		'version' => '1.1.0',
+		'title' => 'Pryaing the Psalms',
+		'category' => 'widgets',
+		'icon' => 'calendar-alt',
+		'description' => 'Registry for praying the Psalms',
+		'example' => array(
+			
+		),
+		'attributes' => array(
+			'start' => array(
+				'type' => 'string',
+				'default' => ''
+			),
+			'end' => array(
+				'type' => 'string',
+				'default' => ''
+			),
+			'daylight_savings' => array(
+				'type' => 'integer',
+				'default' => 0
+			)
+		),
+		'supports' => array(
+			'html' => false,
+			'spacing' => array(
+				'margin' => true,
+				'padding' => true,
+				'blockGap' => true
+			),
+			'color' => array(
+				'background' => true,
+				'text' => true,
+				'gradients' => false
+			),
+			'typography' => array(
+				'fontSize' => true,
+				'lineHeight' => false
+			),
+			'interactivity' => true
+		),
+		'textdomain' => 'iha-orthodox-resources',
+		'editorScript' => 'file:./index.js',
+		'editorStyle' => 'file:./index.css',
+		'style' => 'file:./style-index.css',
+		'render' => 'file:./render.php',
+		'viewScriptModule' => 'file:./view.js',
+		'styles' => array(
+			
+		)
 	)
 );
