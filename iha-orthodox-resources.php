@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 define( 'IHA_ORTHODOX_RESOURCES_DIR', __DIR__ );
-define( 'IHA_ORTHODOX_RESOURCES_VERSION', "0.10.0" );
+define( 'IHA_ORTHODOX_RESOURCES_VERSION', "1.1.0" );
 define( 'IHA_ORTHODOX_RESOURCES_ALLOWED_HOST', 'www.holytrinityorthodox.com' );
 define( 'IHA_ORTHODOX_RESOURCES_NONCE_MESSAGE', '<p>Nonce shall pass.</p>' );
 define( 'IHA_ORTHODOX_RESOURCES_DEFAULT_MESSAGE', '<p>Blessed is he who comes in the name of the LORD.</p>' );
